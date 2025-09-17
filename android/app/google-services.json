@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "275437069126",
+    "project_id": "salesbetapp",
+    "storage_bucket": "salesbetapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:275437069126:android:d9823cf5a9cbe936adbb47",
+        "android_client_info": {
+          "package_name": "com.example.sales_bet_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqM-qsliX2Mx3EfNFPc-eFy4V73kh9FK0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
